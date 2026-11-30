@@ -9,7 +9,7 @@ class Constants:
     
     def coefDrag(re: float) -> float:
         if re <= 0:
-            raise ValueError("Cd undefined for Re less than 0")
+            return 0
         elif re <= 1:
             return 24/re
         elif re <= 10**3:
